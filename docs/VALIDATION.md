@@ -40,7 +40,7 @@ A real nonexistent-user failed login, successful logins and configuration change
 
 ## Release validation
 
-The GitHub release includes the exact install archive and checksum. Review the accompanying AppInspect report/status notes where available; local inspection never substitutes for Splunkbase review. Do not claim marketplace publication or Cloud compatibility until those processes succeed.
+The [Splunkbase listing](https://splunkbase.splunk.com/app/10503) is the source for marketplace availability and its compatibility labels. The GitHub release includes the exact install archive, SHA-256 checksum, and local AppInspect report. The live compatibility evidence above describes the lab environments used for testing.
 
 For complete process and access coverage, use the additional sources in [COVERAGE.md](COVERAGE.md).
 

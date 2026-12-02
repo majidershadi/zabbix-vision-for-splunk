@@ -4,9 +4,9 @@
 
 Zabbix Vision brings Zabbix operations, access and configuration audit, and agent command evidence into Splunk. It connects through API tokens, keeps credentials in native Splunk secure storage, and gives operators seven dashboards for investigating what happened and whether collection is healthy.
 
-**Current public beta: 1.1.3 · Apache-2.0 · Linux Splunk Enterprise · App ID `zabbix_vision`**
+**Current stable release: 1.1.3 · Apache-2.0 · Linux Splunk Enterprise · App ID `zabbix_vision`**
 
-[Download the install package](https://github.com/majidershadi/zabbix-vision-for-splunk/releases/tag/v1.1.3) · [Detailed engineering article](https://majidershadi.github.io/articles/zabbix-vision-for-splunk/) · [Report an issue](https://github.com/majidershadi/zabbix-vision-for-splunk/issues)
+[Splunkbase](https://splunkbase.splunk.com/app/10503) · [GitHub download and checksum](https://github.com/majidershadi/zabbix-vision-for-splunk/releases/tag/v1.1.3) · [Detailed engineering article](https://majidershadi.github.io/articles/zabbix-vision-for-splunk/) · [Report an issue](https://github.com/majidershadi/zabbix-vision-for-splunk/issues)
 
 ## Why this app exists
 
